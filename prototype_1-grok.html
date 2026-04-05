@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>360Geo4Tech • 3D Laser Scanning & Surveying Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&display=swap');
+    
+    :root {
+      --neon-green: #00FFAA;
+    }
+    
+    * {
+      transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+      transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+      transition-duration: 150ms;
+    }
+    
+    .glass {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    
+    .hero-bg {
+      background: radial-gradient(circle at center, #0A2540 0%, #001122 100%);
+    }
+    
+    .neon-text {
+      text-shadow: 0 0 20px var(--neon-green);
+    }
+    
+    .service-card {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .service-card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 0 40px -10px var(--neon-green);
+    }
+    
+    .logo-gradient {
+      background: linear-gradient(90deg, #00FFAA, #00A3FF, #FF00AA);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="bg-[#0A2540] text-white font-inter overflow-x-hidden">
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50 glass border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-cyan-400 via-green-400 to-pink-400 flex items-center justify-center text-2xl font-bold shadow-lg">
+          <span class="text-white">360</span>
+        </div>
+        <div>
+          <h1 class="text-3xl font-bold tracking-tighter logo-gradient">360Geo4Tech</h1>
+          <p class="text-[10px] text-emerald-300 -mt-1 tracking-[2px]">Future Simplified</p>
+        </div>
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="#home" class="hover:text-[#00FFAA]">Home</a>
+        <a href="#services" class="hover:text-[#00FFAA]">Services</a>
+        <a href="#projects" class="hover:text-[#00FFAA]">Projects</a>
+        <a href="#about" class="hover:text-[#00FFAA]">About Us</a>
+        <a href="#training" class="hover:text-[#00FFAA]">Training</a>
+        <a href="#contact" class="hover:text-[#00FFAA]">Contact</a>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <a href="#contact" 
+           class="px-6 py-3 rounded-3xl bg-[#00FFAA] text-black font-semibold text-sm flex items-center gap-2 hover:bg-white hover:shadow-lg hover:shadow-[#00FFAA]/50">
+          <i class="fa-solid fa-paper-plane"></i>
+          Get Quote
+        </a>
+        
+        <!-- Mobile Menu Button -->
+        <button onclick="toggleMobileMenu()" class="md:hidden text-2xl">
+          <i class="fa-solid fa-bars" id="menu-icon"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden glass border-t border-white/10 px-6 py-6">
+      <div class="flex flex-col gap-6 text-lg">
+        <a href="#home" onclick="toggleMobileMenu()">Home</a>
+        <a href="#services" onclick="toggleMobileMenu()">Services</a>
+        <a href="#projects" onclick="toggleMobileMenu()">Projects</a>
+        <a href="#about" onclick="toggleMobileMenu()">About Us</a>
+        <a href="#training" onclick="toggleMobileMenu()">Training</a>
+        <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO - SERVICE FOCUSED -->
+  <section id="home" class="hero-bg min-h-screen flex items-center relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 pt-20 pb-16 grid md:grid-cols-2 gap-12 items-center">
+      <div class="space-y-8">
+        <div class="inline-flex items-center gap-2 px-5 py-2 rounded-3xl glass text-sm font-medium">
+          <i class="fa-solid fa-bolt text-[#00FFAA]"></i>
+          3D Laser Scanning • Surveying • Modeling • Reality Capture
+        </div>
+        
+        <h1 class="text-6xl md:text-7xl font-bold leading-none tracking-tighter neon-text">
+          PRECISION<br>SERVICES<br>DELIVERED
+        </h1>
+        
+        <p class="text-2xl text-gray-300">
+          End-to-end 3D laser scanning, surveying &amp; modeling solutions for industrial, infrastructure &amp; heritage projects.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+          <a href="#services" 
+             class="px-8 py-5 rounded-3xl bg-[#00FFAA] text-black font-semibold text-lg flex items-center gap-3 hover:scale-105">
+            Browse All Services
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contact" 
+             class="px-8 py-5 rounded-3xl border-2 border-white/40 hover:border-[#00FFAA] font-medium text-lg flex items-center gap-3">
+            Request a Quote
+          </a>
+        </div>
+      </div>
+
+      <!-- Right visual -->
+      <div class="relative hidden md:block">
+        <div class="absolute -inset-10 bg-gradient-to-br from-[#00FFAA]/20 to-transparent rounded-[4rem] blur-3xl"></div>
+        <div class="glass rounded-3xl p-8 border border-white/20 relative z-10">
+          <div class="aspect-video bg-[#001122] rounded-2xl flex items-center justify-center overflow-hidden border border-[#00FFAA]/30">
+            <div class="text-center">
+              <div class="text-7xl mb-4">📡</div>
+              <h3 class="text-4xl font-bold text-[#00FFAA]">Live 3D Scanning</h3>
+              <p class="text-gray-400">High-accuracy reality capture in real time</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES - MAIN FOCUS -->
+  <section id="services" class="py-20 bg-[#0A2540]">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-5xl font-bold tracking-tight">Our Core Services</h2>
+        <p class="text-gray-400 mt-4 text-xl">Complete suite of 3D laser scanning, surveying and modeling solutions</p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <div class="service-card glass rounded-3xl p-6 text-center">
+          <div class="text-5xl mb-6">📡</div>
+          <h4 class="text-xl font-semibold">3D Laser Scanning</h4>
+          <p class="text-sm text-gray-400 mt-2">Terrestrial, mobile &amp; high-precision scanning</p>
+        </div>
+        <div class="service-card glass rounded-3xl p-6 text-center">
+          <div class="text-5xl mb-6">🏗️</div>
+          <h4 class="text-xl font-semibold">Plant 3D Modeling</h4>
+          <p class="text-sm text-gray-400 mt-2">Piping, equipment &amp; structural modeling</p>
+        </div>
+        <div class="service-card glass rounded-3xl p-6 text-center">
+          <div class="text-5xl mb-6">📐</div>
+          <h4 class="text-xl font-semibold">As-Built / Site Survey</h4>
+          <p class="text-sm text-gray-400 mt-2">Accurate reality capture of existing assets</p>
+        </div>
+        <div class="service-card glass rounded-3xl p-6 text-center">
+          <div class="text-5xl mb-6">🛠️</div>
+          <h4 class="text-xl font-semibold">Pipe Line &amp; Equipment Survey</h4>
+          <p class="text-sm text-gray-400 mt-2">Industrial piping &amp; mechanical surveys</p>
+        </div>
+        <div class="service-card glass rounded-3xl p-6 text-center">
+          <div class="text-5xl mb-6">🏢</div>
+          <h4 class="text-xl font-semibold">Building Information Modeling</h4>
+          <p class="text-sm text-gray-400 mt-2">BIM for architecture &amp; construction</p>
+        </div>
+        <div class="service-card glass rounded-3xl p-6 text-center">
+          <div class="text-5xl mb-6">🔄</div>
+          <h4 class="text-xl font-semibold">Reverse Engineering</h4>
+          <p class="text-sm text-gray-400 mt-2">Scan-to-CAD for legacy equipment</p>
+        </div>
+        <div class="service-card glass rounded-3xl p-6 text-center">
+          <div class="text-5xl mb-6">📄</div>
+          <h4 class="text-xl font-semibold">2D Drafting &amp; CAD Conversion</h4>
+          <p class="text-sm text-gray-400 mt-2">Paper-to-digital conversion</p>
+        </div>
+        <div class="service-card glass rounded-3xl p-6 text-center">
+          <div class="text-5xl mb-6">🚁</div>
+          <h4 class="text-xl font-semibold">LiDAR / Mobile / Drone Survey</h4>
+          <p class="text-sm text-gray-400 mt-2">Aerial &amp; mobile mapping</p>
+        </div>
+        <div class="service-card glass rounded-3xl p-6 text-center">
+          <div class="text-5xl mb-6">🕳️</div>
+          <h4 class="text-xl font-semibold">Tunnel Survey</h4>
+          <p class="text-sm text-gray-400 mt-2">Underground infrastructure scanning</p>
+        </div>
+        <div class="service-card glass rounded-3xl p-6 text-center">
+          <div class="text-5xl mb-6">📍</div>
+          <h4 class="text-xl font-semibold">Boundary &amp; Topography Survey</h4>
+          <p class="text-sm text-gray-400 mt-2">Land &amp; topographic surveys</p>
+        </div>
+        <div class="service-card glass rounded-3xl p-6 text-center">
+          <div class="text-5xl mb-6">🛣️</div>
+          <h4 class="text-xl font-semibold">Highway &amp; Road Survey</h4>
+          <p class="text-sm text-gray-400 mt-2">Linear infrastructure mapping</p>
+        </div>
+        <div class="service-card glass rounded-3xl p-6 text-center">
+          <div class="text-5xl mb-6">📡</div>
+          <h4 class="text-xl font-semibold">Total Station &amp; DGPS Survey</h4>
+          <p class="text-sm text-gray-400 mt-2">Traditional &amp; modern surveying</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-20 bg-black/60">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-5xl font-bold tracking-tight">Featured Projects</h2>
+        <p class="text-gray-400 text-xl">Delivered across oil &amp; gas, infrastructure &amp; heritage sectors</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="glass rounded-3xl overflow-hidden">
+          <div class="h-48 bg-gradient-to-br from-orange-500 to-red-500 flex items-center justify-center text-6xl">🛢️</div>
+          <div class="p-6">
+            <p class="text-xs text-gray-400">ANGOLA • CHEVRON</p>
+            <h4 class="font-semibold text-xl mt-1">North Nemba Platform</h4>
+          </div>
+        </div>
+        <div class="glass rounded-3xl overflow-hidden">
+          <div class="h-48 bg-gradient-to-br from-yellow-400 to-amber-500 flex items-center justify-center text-6xl">🏭</div>
+          <div class="p-6">
+            <p class="text-xs text-gray-400">QATAR • SHELL</p>
+            <h4 class="font-semibold text-xl mt-1">Shell GTL Pearl</h4>
+          </div>
+        </div>
+        <div class="glass rounded-3xl overflow-hidden">
+          <div class="h-48 bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center text-6xl">🏗️</div>
+          <div class="p-6">
+            <p class="text-xs text-gray-400">INDIA • HPCL</p>
+            <h4 class="font-semibold text-xl mt-1">HPCL Refinery</h4>
+          </div>
+        </div>
+        <div class="glass rounded-3xl overflow-hidden">
+          <div class="h-48 bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center text-6xl">🌉</div>
+          <div class="p-6">
+            <p class="text-xs text-gray-400">INDIA</p>
+            <h4 class="font-semibold text-xl mt-1">Chenab River Bridge</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US - CONSOLIDATED IN ONE PLACE ONLY -->
+  <section id="about" class="py-20 bg-[#0A2540]">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-5xl font-bold tracking-tight mb-6">About 360Geo4Tech</h2>
+        <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+          We are a specialized 3D laser scanning, surveying and modeling company delivering precision solutions for complex industrial, infrastructure and heritage projects worldwide.
+        </p>
+        
+        <!-- Consolidated company + leadership info -->
+        <div class="mt-16 glass rounded-3xl p-10">
+          <div class="flex flex-col md:flex-row items-center gap-10">
+            <div class="flex-1 text-left">
+              <div class="text-[#00FFAA] text-sm font-semibold mb-3">ESTABLISHED EXPERTISE</div>
+              <h3 class="text-3xl font-semibold">Led by Amit Kumar Rohilla</h3>
+              <p class="text-gray-400 mt-4">
+                With deep domain knowledge in 3D laser scanning and surveying, our leadership ensures every project meets the highest standards of accuracy and efficiency.
+              </p>
+              <div class="mt-8 flex items-center gap-8 text-sm">
+                <div><span class="text-4xl font-bold text-[#00FFAA]">20+</span><br>Years</div>
+                <div><span class="text-4xl font-bold text-[#00FFAA]">80+</span><br>Projects</div>
+                <div><span class="text-4xl font-bold text-[#00FFAA]">4</span><br>Continents</div>
+              </div>
+            </div>
+            <div class="flex-1 border-l border-white/20 pl-10 text-left">
+              <p class="text-gray-300 leading-relaxed">
+                From oil &amp; gas platforms and refineries to metro tunnels, heritage sites and the world’s highest railway bridge — we provide complete 3D reality capture and modeling services that simplify complex projects.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING NOTE -->
+  <section id="training" class="py-16 bg-gradient-to-r from-[#00FFAA] to-cyan-400 text-black">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-3 text-2xl font-semibold">
+        <span class="text-4xl">📌</span>
+        B-Tech Freshers Can Join Us for Training Purpose
+      </div>
+      <p class="text-xl mt-6 max-w-xl mx-auto">
+        We actively mentor and train fresh B-Tech engineers in 3D laser scanning, surveying &amp; modeling technologies.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-[#0A2540]">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-16">
+        <div>
+          <h2 class="text-5xl font-bold">Let’s Discuss Your Project</h2>
+          <p class="mt-4 text-gray-400 text-xl">Get a custom quote for your 3D scanning or surveying requirement</p>
+          
+          <form class="mt-10 space-y-6">
+            <div class="grid grid-cols-2 gap-6">
+              <input type="text" placeholder="Your Name" class="glass border-0 rounded-3xl px-6 py-5 text-white placeholder:text-gray-400 focus:outline-none">
+              <input type="email" placeholder="Email Address" class="glass border-0 rounded-3xl px-6 py-5 text-white placeholder:text-gray-400 focus:outline-none">
+            </div>
+            <input type="tel" placeholder="Phone (+91)" class="glass border-0 rounded-3xl px-6 py-5 text-white placeholder:text-gray-400 focus:outline-none w-full">
+            <textarea placeholder="Project details (e.g., refinery, bridge, heritage site...)" rows="5" class="glass border-0 rounded-3xl px-6 py-5 text-white placeholder:text-gray-400 focus:outline-none w-full"></textarea>
+            
+            <button type="button" class="w-full py-6 rounded-3xl bg-[#00FFAA] text-black font-bold text-xl flex items-center justify-center gap-3 hover:shadow-2xl hover:shadow-[#00FFAA]/50">
+              SEND REQUEST
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+
+        <div class="glass rounded-3xl p-10 h-fit">
+          <h3 class="text-2xl font-semibold mb-8">Contact Information</h3>
+          <div class="space-y-8">
+            <div class="flex gap-4">
+              <i class="fa-solid fa-map-marker-alt text-2xl text-[#00FFAA]"></i>
+              <div>
+                Corporate Office: 80/11-A, Shanti Nagar, Hisar-125001, Haryana, India
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <i class="fa-solid fa-phone text-2xl text-[#00FFAA]"></i>
+              <a href="tel:+918019460250" class="text-lg">+91 80194 60250</a>
+            </div>
+            <div class="flex gap-4">
+              <i class="fa-solid fa-envelope text-2xl text-[#00FFAA]"></i>
+              <a href="mailto:360geo4tech@gmail.com" class="text-lg">360geo4tech@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black py-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-6 text-center text-sm text-gray-400">
+      © 2026 360Geo4Tech • All Rights Reserved
+    </div>
+  </footer>
+
+  <script>
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu')
+      const icon = document.getElementById('menu-icon')
+      menu.classList.toggle('hidden')
+      if (menu.classList.contains('hidden')) {
+        icon.classList.replace('fa-xmark', 'fa-bars')
+      } else {
+        icon.classList.replace('fa-bars', 'fa-xmark')
+      }
+    }
+  </script>
+</body>
+</html>
